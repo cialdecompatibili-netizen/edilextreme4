@@ -124,7 +124,30 @@ share: false
   .blog-img { width: 100%; height: 200px; }
   .blog-footer { flex-direction: column; align-items: flex-start; }
 }
+
+/* FILTRI CATEGORIA: pillole cliccabili in cima, calcolate da sole da site.categories con il numero di articoli */
+.blog-filtri { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.5rem 0 .5rem; padding: 0; list-style: none; }
+.blog-filtri li { margin: 0; padding: 0; }
+.blog-filtri a {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .85rem; font-weight: 600; line-height: 1.2;
+  color: #3f6b00; background: transparent;
+  border: 1.5px solid #3f6b00; border-radius: 999px;
+  padding: 7px 16px; text-decoration: none !important;
+  transition: background .18s, color .18s, transform .18s, box-shadow .18s;
+}
+.blog-filtri a:hover { background: #95d600; color: #15191d !important; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(149,214,0,.4); }
+.blog-filtri .n { font-size: .72rem; font-weight: 700; opacity: .75; }
 </style>
+
+{% assign cats_sorted = site.categories | sort %}
+{% if cats_sorted.size > 0 %}
+<ul class="blog-filtri">
+  {% for c in cats_sorted %}
+  <li><a href="{{ '/categorie/' | relative_url }}#{{ c[0] | slugify }}">{{ c[0] | capitalize }} <span class="n">{{ c[1].size }}</span></a></li>
+  {% endfor %}
+</ul>
+{% endif %}
 
 <ul class="blog-list">
   {% for post in site.posts %}
