@@ -10,16 +10,23 @@ share: false
 <style>
 .blog-list { list-style: none; padding: 0; margin: 2em 0 0; }
 
+.blog-list { display: flex; flex-direction: column; gap: 1.1rem; }
 .blog-item {
+  position: relative;
   display: flex;
-  gap: 2.6rem;
+  gap: 1.6rem;
   align-items: flex-start;
-  padding: 2.5rem 0;
-  border-bottom: 1px solid #e8e8e8;
-  transition: opacity 0.25s;
+  padding: 1.1rem;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 14px;
+  transition: border-color .2s, box-shadow .2s, transform .2s;
 }
-.blog-item:last-child { border-bottom: none; }
-.blog-item:hover { opacity: 0.82; }
+.blog-item:hover { border-color: #95d600; box-shadow: 0 8px 24px rgba(0,0,0,.08); transform: translateY(-2px); }
+/* tutta la card cliccabile: il link del titolo si estende su tutta la card; pillole e tag restano cliccabili sopra */
+.blog-title::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 14px; }
+.blog-cat, .blog-tag { position: relative; z-index: 2; }
+.blog-img { border-radius: 10px; }
 
 .blog-img {
   flex-shrink: 0;
