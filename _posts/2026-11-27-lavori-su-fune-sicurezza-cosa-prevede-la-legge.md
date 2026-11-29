@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori su fune: cosa prevede la legge e come si lavora in sicurezza"
 date: 2026-11-27
+permalink: /sicurezza-e-normativa/lavori-su-fune-sicurezza-cosa-prevede-la-legge/
 excerpt: "Doppia fune, formazione, piano di lavoro e soccorso: i requisiti da pretendere da chi lavora in quota sul tuo edificio."
 seo_title: "Lavori su fune: cosa prevede la legge e come si lavora in sicurezza"
 seo_description: "Lavori su fune: requisiti del D.Lgs. 81/2008, doppia fune, formazione degli operatori e piano di soccorso. Cosa pretendere da un'impresa."

@@ -2,6 +2,7 @@
 layout: single
 title: "Sopralluogo gratuito per lavori in quota: come funziona e cosa preparare"
 date: 2026-11-24
+permalink: /costi-e-preventivi/sopralluogo-gratuito-come-funziona/
 excerpt: "Dalla prima foto al preventivo scritto: cosa succede, quanto tempo serve e cosa conviene preparare."
 seo_title: "Sopralluogo gratuito per lavori in quota: come funziona e cosa preparare"
 seo_description: "Come funziona il sopralluogo gratuito per lavori in quota: dalla richiesta al preventivo scritto, cosa preparare e cosa aspettarti da un'impresa seria."

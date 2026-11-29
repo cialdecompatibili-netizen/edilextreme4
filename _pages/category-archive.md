@@ -22,7 +22,7 @@ classes: wide
 .cg-sec:target{display:block}
 .cg-back{display:inline-block;margin:0 0 1rem;font-size:.9rem;color:#3f6b00;text-decoration:none}
 .cg-back:hover{text-decoration:underline}
-.cg-head h2{margin:0 0 .25rem !important;font-size:1.6rem}
+.cg-title{margin:0 0 .25rem;font-size:1.6rem;font-weight:700;line-height:1.3;color:#111}
 .cg-head p{margin:0 0 1.1rem !important;color:#666;max-width:46rem}
 .cg-sec .exr{gap:.75rem;max-width:none}
 .cg-sec .exr-i{grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:1.25rem;padding:.6rem;box-shadow:none}
@@ -41,7 +41,7 @@ classes: wide
 <a class="cg-card" href="#{{ cat[0] | slugify }}">
   <div class="cg-img">{% if first_post.header.teaser %}<img src="{{ first_post.header.teaser | relative_url }}" alt="{{ cat[0] }}" loading="lazy" decoding="async">{% endif %}</div>
   <div class="cg-body">
-    <h2 class="cg-name">{{ cat[0] | capitalize }}</h2>
+    <div class="cg-name">{{ cat[0] | capitalize }}</div>
     {% if cat_data.descrizione and cat_data.descrizione != "" %}<p class="cg-desc">{{ cat_data.descrizione | strip_html }}</p>{% endif %}
     <span class="cg-count">{{ cat[1].size }} {% if cat[1].size == 1 %}articolo{% else %}articoli{% endif %}</span>
   </div>
@@ -55,7 +55,7 @@ classes: wide
 <section class="cg-sec" id="{{ cat[0] | slugify }}">
   <a class="cg-back" href="{{ '/categorie/' | relative_url }}">&larr; Tutte le categorie</a>
   <div class="cg-head">
-    <h2>{{ cat[0] | capitalize }}</h2>
+    <div class="cg-title">{{ cat[0] | capitalize }}</div>
     {% if cat_data.descrizione and cat_data.descrizione != "" %}<p>{{ cat_data.descrizione | strip_html }}</p>{% endif %}
   </div>
   {% include ex-lista.html items=items vista="riga" thumb=true cta="Scopri" %}

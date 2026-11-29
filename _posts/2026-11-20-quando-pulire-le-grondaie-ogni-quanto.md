@@ -2,6 +2,7 @@
 layout: single
 title: "Ogni quanto vanno pulite le grondaie? Il calendario giusto, anno per anno"
 date: 2026-11-20
+permalink: /manutenzione/quando-pulire-le-grondaie-ogni-quanto/
 excerpt: "Non c'è una data unica: dipende da alberi, tetto ed esposizione. Come decidere e quando fare il controllo."
 seo_title: "Ogni quanto vanno pulite le grondaie? Il calendario giusto, anno per anno"
 seo_description: "Ogni quanto pulire le grondaie? Dipende da alberi vicini, tipo di tetto e zona. Il calendario consigliato e i segnali che indicano che è ora."

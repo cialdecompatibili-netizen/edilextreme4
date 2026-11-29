@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori su fune nel Lazio: dove interveniamo e quali servizi trovi in ogni provincia"
 date: 2026-11-29
+permalink: /lavori-nel-lazio/lavori-su-fune-nel-lazio-roma-viterbo-rieti-latina-frosinone/
 excerpt: "Roma, Viterbo, Rieti, Latina e Frosinone: i servizi in quota disponibili in ogni provincia e come richiedere un sopralluogo."
 seo_title: "Lavori su fune nel Lazio: dove interveniamo e quali servizi trovi in ogni provincia"
 seo_description: "Lavori in quota su fune a Roma, Viterbo, Rieti, Latina e Frosinone: grondaie, impermeabilizzazioni, pulizia vetri, fotovoltaico e messa in sicurezza."

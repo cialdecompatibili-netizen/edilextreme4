@@ -2,6 +2,7 @@
 layout: single
 title: "Grondaia che perde: le 6 cause più comuni e cosa fare prima che si rovini la facciata"
 date: 2026-11-16
+permalink: /problemi-e-urgenze/grondaia-che-perde-cause-e-cosa-fare/
 excerpt: "Acqua che cola sul muro, macchie sotto la gronda, grondaia che trabocca: come capire la causa e quando serve chiamare un tecnico."
 seo_title: "Grondaia che perde: le 6 cause più comuni e cosa fare prima che si rovini la facciata"
 seo_description: "Grondaia che perde o trabocca? Le cause più comuni (foglie, giunti, pendenza, staffe), cosa puoi controllare da solo e quando serve intervenire in quota."

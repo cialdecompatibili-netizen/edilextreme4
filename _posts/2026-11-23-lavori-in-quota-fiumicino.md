@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Fiumicino: vento di mare, tetti piani e pannelli solari da pulire"
 date: 2026-11-23
+permalink: /lavori-nel-lazio/lavori-in-quota-fiumicino/
 excerpt: "Tetti piani, fotovoltaico e salsedine: cosa controllare a Fiumicino e come intervenire dall'alto."
 seo_title: "Lavori in quota a Fiumicino: vento di mare, tetti piani e pannelli solari da pulire"
 seo_description: "Lavori in quota a Fiumicino su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

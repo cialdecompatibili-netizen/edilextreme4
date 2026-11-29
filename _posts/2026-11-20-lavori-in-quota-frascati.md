@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Frascati e Castelli Romani: ville, alberi e grondaie piene di foglie"
 date: 2026-11-20
+permalink: /lavori-nel-lazio/lavori-in-quota-frascati/
 excerpt: "Tra ville e giardini dei Castelli Romani le grondaie si riempiono in fretta: manutenzione e potatura dall'alto, senza ponteggio."
 seo_title: "Lavori in quota a Frascati e Castelli Romani: ville, alberi e grondaie piene di foglie"
 seo_description: "Lavori in quota a Frascati su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

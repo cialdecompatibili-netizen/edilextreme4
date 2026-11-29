@@ -2,6 +2,7 @@
 layout: single
 title: "Quanto costa un lavoro in quota? Le 7 voci che fanno cambiare il prezzo"
 date: 2026-11-23
+permalink: /costi-e-preventivi/da-cosa-dipende-il-costo-dei-lavori-in-quota/
 excerpt: "Perché due preventivi per la stessa grondaia possono essere diversi: altezza, accesso, materiali, tempi e sicurezza."
 seo_title: "Quanto costa un lavoro in quota? Le 7 voci che fanno cambiare il prezzo"
 seo_description: "Quanto costa un lavoro in quota su fune? Le voci che cambiano il prezzo: altezza, accesso, durata, materiali, sicurezza. Come confrontare i preventivi."

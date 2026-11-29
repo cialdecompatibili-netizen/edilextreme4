@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Civitavecchia: porto, facciate vicino al mare e coperture da proteggere"
 date: 2026-11-24
+permalink: /lavori-nel-lazio/lavori-in-quota-civitavecchia/
 excerpt: "Aria di mare, edifici di varie epoche e coperture esposte: grondaie e facciate di Civitavecchia da controllare ogni anno."
 seo_title: "Lavori in quota a Civitavecchia: porto, facciate vicino al mare e coperture da proteggere"
 seo_description: "Lavori in quota a Civitavecchia su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

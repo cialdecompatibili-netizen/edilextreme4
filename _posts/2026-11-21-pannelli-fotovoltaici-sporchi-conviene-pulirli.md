@@ -2,6 +2,7 @@
 layout: single
 title: "Pannelli fotovoltaici sporchi: conviene pulirli? Come capirlo e ogni quanto"
 date: 2026-11-21
+permalink: /manutenzione/pannelli-fotovoltaici-sporchi-conviene-pulirli/
 excerpt: "Polvere, pollini, guano e foglie riducono la resa. Come valutare se è il momento di pulire e come si fa senza rischi."
 seo_title: "Pannelli fotovoltaici sporchi: conviene pulirli? Come capirlo e ogni quanto"
 seo_description: "Pannelli fotovoltaici sporchi: quando conviene pulirli, come capire se la resa cala e come si fa in sicurezza su tetti e coperture."

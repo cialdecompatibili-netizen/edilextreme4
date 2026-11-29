@@ -2,6 +2,7 @@
 layout: single
 title: "Come riconoscere un'impresa seria per lavori in quota: 8 domande da fare prima di firmare"
 date: 2026-11-28
+permalink: /sicurezza-e-normativa/come-riconoscere-impresa-seria-lavori-in-quota/
 excerpt: "Prezzi troppo bassi, nessun sopralluogo, niente attestati: i campanelli d'allarme e le domande che mettono in chiaro tutto."
 seo_title: "Come riconoscere un'impresa seria per lavori in quota: 8 domande da fare prima di firmare"
 seo_description: "Come scegliere un'impresa per lavori in quota: 8 domande da fare, documenti da chiedere e segnali che devono metterti in guardia."

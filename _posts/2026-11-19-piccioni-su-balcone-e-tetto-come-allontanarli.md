@@ -2,6 +2,7 @@
 layout: single
 title: "Piccioni su balcone, cornicioni e tetto: come allontanarli davvero"
 date: 2026-11-19
+permalink: /problemi-e-urgenze/piccioni-su-balcone-e-tetto-come-allontanarli/
 excerpt: "Guano, rumore e grondaie intasate: perché i piccioni tornano sempre e quali sistemi dissuasori funzionano."
 seo_title: "Piccioni su balcone, cornicioni e tetto: come allontanarli davvero"
 seo_description: "Piccioni su balcone, cornicioni e tetto: perché tornano, quali dissuasori funzionano (punte, reti, cavi) e quando serve intervenire in quota."

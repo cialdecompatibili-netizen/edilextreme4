@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota ad Anzio e Nettuno: salsedine, vento e terrazzi esposti al mare"
 date: 2026-11-22
+permalink: /lavori-nel-lazio/lavori-in-quota-anzio/
 excerpt: "Vicino al mare la salsedine consuma lamiere, ringhiere e guaine: come proteggere terrazzi e grondaie."
 seo_title: "Lavori in quota ad Anzio e Nettuno: salsedine, vento e terrazzi esposti al mare"
 seo_description: "Lavori in quota a Anzio e Nettuno su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

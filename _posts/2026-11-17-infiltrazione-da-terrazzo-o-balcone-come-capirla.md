@@ -2,6 +2,7 @@
 layout: single
 title: "Infiltrazione dal terrazzo o dal balcone: come riconoscerla e cosa fare subito"
 date: 2026-11-17
+permalink: /problemi-e-urgenze/infiltrazione-da-terrazzo-o-balcone-come-capirla/
 excerpt: "Macchie sul soffitto del piano di sotto, intonaco che si stacca, muffa: i segnali di un'infiltrazione e i primi passi da fare."
 seo_title: "Infiltrazione dal terrazzo o dal balcone: come riconoscerla e cosa fare subito"
 seo_description: "Infiltrazione da terrazzo o balcone: segnali, cause (guaina, giunti, scarichi) e cosa fare subito. Quando serve impermeabilizzare e come si interviene."

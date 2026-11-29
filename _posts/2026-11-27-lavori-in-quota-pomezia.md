@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Pomezia: uffici, capannoni e vetrate da pulire senza fermare l'attività"
 date: 2026-11-27
+permalink: /lavori-nel-lazio/lavori-in-quota-pomezia/
 excerpt: "Edifici con grandi vetrate e coperture ampie: a Pomezia la pulizia in quota è più semplice e veloce su fune."
 seo_title: "Lavori in quota a Pomezia: uffici, capannoni e vetrate da pulire senza fermare l'attività"
 seo_description: "Lavori in quota a Pomezia su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

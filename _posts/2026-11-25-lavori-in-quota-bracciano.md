@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Bracciano: borgo medievale, lago e case immerse nel verde"
 date: 2026-11-25
+permalink: /lavori-nel-lazio/lavori-in-quota-bracciano/
 excerpt: "Vicoli del borgo e ville vicino al lago: grondaie, tetti e alberi da gestire con la fune."
 seo_title: "Lavori in quota a Bracciano: borgo medievale, lago e case immerse nel verde"
 seo_description: "Lavori in quota a Bracciano su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

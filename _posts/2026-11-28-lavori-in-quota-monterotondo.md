@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Monterotondo e Mentana: palazzine, ville e centro storico"
 date: 2026-11-28
+permalink: /lavori-nel-lazio/lavori-in-quota-monterotondo/
 excerpt: "Dal centro storico alle zone residenziali: grondaie, balconi e coperture a Monterotondo e Mentana senza ponteggio."
 seo_title: "Lavori in quota a Monterotondo e Mentana: palazzine, ville e centro storico"
 seo_description: "Lavori in quota a Monterotondo e Mentana su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

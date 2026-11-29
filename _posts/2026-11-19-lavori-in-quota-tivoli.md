@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Tivoli: centro storico in pendenza, tetti in coppi e pietra"
 date: 2026-11-19
+permalink: /lavori-nel-lazio/lavori-in-quota-tivoli/
 excerpt: "Vie ripide, edifici in pietra e tetti in coppi: a Tivoli la fune permette di intervenire dove il ponteggio non arriva."
 seo_title: "Lavori in quota a Tivoli: centro storico in pendenza, tetti in coppi e pietra"
 seo_description: "Lavori in quota a Tivoli su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

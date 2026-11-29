@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota ad Albano Laziale e Ariccia: boschi, lago e grondaie da liberare"
 date: 2026-11-29
+permalink: /lavori-nel-lazio/lavori-in-quota-albano/
 excerpt: "Tra boschi e aree verdi dei Castelli Romani, grondaie e tetti ricevono molti detriti: come tenerli liberi."
 seo_title: "Lavori in quota ad Albano Laziale e Ariccia: boschi, lago e grondaie da liberare"
 seo_description: "Lavori in quota a Albano Laziale e Ariccia su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

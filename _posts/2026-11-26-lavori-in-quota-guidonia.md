@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Guidonia Montecelio: condomini, balconi e terrazzi da ripristinare"
 date: 2026-11-26
+permalink: /lavori-nel-lazio/lavori-in-quota-guidonia/
 excerpt: "Palazzine, balconi e terrazzi: a Guidonia i condomini possono intervenire su fune senza ponteggio per ogni piccolo lavoro."
 seo_title: "Lavori in quota a Guidonia Montecelio: condomini, balconi e terrazzi da ripristinare"
 seo_description: "Lavori in quota a Guidonia Montecelio su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

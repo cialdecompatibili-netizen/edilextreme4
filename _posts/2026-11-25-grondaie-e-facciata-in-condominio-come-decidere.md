@@ -2,6 +2,7 @@
 layout: single
 title: "Grondaie, facciata e tetto in condominio: come arrivare alla decisione in assemblea"
 date: 2026-11-25
+permalink: /condomini/grondaie-e-facciata-in-condominio-come-decidere/
 excerpt: "Dal problema segnalato al voto in assemblea: documenti, preventivi e domande da fare per decidere in modo ordinato."
 seo_title: "Grondaie, facciata e tetto in condominio: come arrivare alla decisione in assemblea"
 seo_description: "Lavori in condominio su grondaie, facciata e tetto: come presentare il problema, confrontare i preventivi e arrivare preparati all'assemblea."

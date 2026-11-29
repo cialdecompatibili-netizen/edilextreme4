@@ -2,6 +2,7 @@
 layout: single
 title: "Canna fumaria: pulizia e controlli, perché non vanno trascurati"
 date: 2026-11-22
+permalink: /manutenzione/canna-fumaria-pulizia-controlli-annuali/
 excerpt: "Fuliggine, creosoto e ostruzioni: cosa rischia una canna fumaria sporca e cosa controllare ogni stagione."
 seo_title: "Canna fumaria: pulizia e controlli, perché non vanno trascurati"
 seo_description: "Canna fumaria sporca: rischi (fuliggine, creosoto, ostruzioni), segnali da riconoscere e controlli consigliati ogni anno per stufe e camini."

@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Velletri: grondaie, coperture e facciate di case e condomini"
 date: 2026-11-21
+permalink: /lavori-nel-lazio/lavori-in-quota-velletri/
 excerpt: "Da Velletri alle campagne dei Castelli: grondaie, coperture e facciate raggiungibili su fune senza ponteggi."
 seo_title: "Lavori in quota a Velletri: grondaie, coperture e facciate di case e condomini"
 seo_description: "Lavori in quota a Velletri su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

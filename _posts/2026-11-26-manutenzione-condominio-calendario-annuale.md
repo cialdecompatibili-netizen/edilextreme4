@@ -2,6 +2,7 @@
 layout: single
 title: "Manutenzione del condominio in alto: il calendario annuale che evita le emergenze"
 date: 2026-11-26
+permalink: /condomini/manutenzione-condominio-calendario-annuale/
 excerpt: "Grondaie, tetto, facciata, vetri e fotovoltaico: cosa controllare in ogni stagione per spendere meno e rischiare meno."
 seo_title: "Manutenzione del condominio in alto: il calendario annuale che evita le emergenze"
 seo_description: "Calendario annuale di manutenzione per condomini: grondaie, tetto, facciata, vetri e fotovoltaico. Cosa controllare in ogni stagione."

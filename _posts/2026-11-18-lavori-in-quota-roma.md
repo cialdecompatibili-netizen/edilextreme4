@@ -2,6 +2,7 @@
 layout: single
 title: "Lavori in quota a Roma: palazzi d'epoca, cortili stretti e cornicioni da controllare"
 date: 2026-11-18
+permalink: /lavori-nel-lazio/lavori-in-quota-roma/
 excerpt: "A Roma i palazzi storici, le vie strette e i cortili chiusi rendono il ponteggio costoso e invasivo: quando conviene lavorare su fune."
 seo_title: "Lavori in quota a Roma: palazzi d'epoca, cortili stretti e cornicioni da controllare"
 seo_description: "Lavori in quota a Roma su doppia fune: grondaie, tetti, facciate e messa in sicurezza senza ponteggio. Sopralluogo gratuito in provincia di Roma."

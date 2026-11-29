@@ -2,6 +2,7 @@
 layout: single
 title: "Intonaco che cade o cornicione pericolante: cosa fare e perché non va rimandato"
 date: 2026-11-18
+permalink: /problemi-e-urgenze/intonaco-che-cade-cornicione-pericolante-cosa-fare/
 excerpt: "Pezzi di facciata che si staccano sono un rischio per chi passa sotto. Come comportarsi e come si mette in sicurezza un edificio."
 seo_title: "Intonaco che cade o cornicione pericolante: cosa fare e perché non va rimandato"
 seo_description: "Intonaco che cade, cornicione o balcone che si sgretola: cosa fare subito, come si mette in sicurezza la facciata e perché conviene intervenire presto."
