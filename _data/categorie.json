@@ -10,5 +10,29 @@
   {
     "nome": "servizi",
     "descrizione": "Approfondimenti sui servizi offerti: lavori in fune, impermeabilizzazioni, manutenzioni"
+  },
+  {
+    "nome": "Problemi e urgenze",
+    "descrizione": "Grondaie che perdono, infiltrazioni, intonaci che cadono, piccioni: cosa controllare e quando intervenire subito"
+  },
+  {
+    "nome": "Manutenzione",
+    "descrizione": "Cosa pulire e controllare ogni anno su grondaie, tetti, fotovoltaico e canne fumarie per evitare danni"
+  },
+  {
+    "nome": "Costi e preventivi",
+    "descrizione": "Da cosa dipende il prezzo dei lavori in quota e come confrontare i preventivi"
+  },
+  {
+    "nome": "Condomini",
+    "descrizione": "Guide per amministratori e condomini: lavori in facciata, tetto e grondaie, dalla decisione al cantiere"
+  },
+  {
+    "nome": "Sicurezza e normativa",
+    "descrizione": "Lavori su fune: cosa prevede la legge, come riconoscere un'impresa seria e come si lavora in sicurezza"
+  },
+  {
+    "nome": "Lavori nel Lazio",
+    "descrizione": "Dove interveniamo: Roma, Viterbo, Rieti, Latina e Frosinone con le loro province"
   }
 ]
